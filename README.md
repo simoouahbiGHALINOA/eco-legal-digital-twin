@@ -1,48 +1,46 @@
 # eco-legal-digital-twin
 
-A deterministic digital-twin runtime with state updates, telemetry snapshots, and invariant checks.
+A small, dependency-free JavaScript service for maintaining an auditable operational projection of legal matters. It tracks matter state, parties, jurisdiction, docket identifiers, deadlines, filing references, holds, and versioned history.
 
-## Domain
+## Run and validate
 
-This repository implements a concrete legal operations design around matters and filing records.
+Requires Node.js 20 or later.
 
-## Architecture
-
-- Domain-specific entity validation
-- Atomic JSON persistence with startup recovery
-- Immutable audit history
-- REST-style HTTP endpoints
-- Dependency-free runtime
-- Focused unit/integration tests
-- GitHub Actions CI
-
-## API
-
-Start with:
-
-```powershell
+```sh
 npm ci
+npm run lint
+npm test
+npm run build
 npm start
 ```
+
+The server listens on `127.0.0.1:4173`. Set `PORT` to change the port and `ECO_DATA_DIR` to select the JSON persistence directory.
+
+## API
 
 - `GET /health`
 - `GET /matters`
 - `POST /matters`
+- `GET /matters/{id}`
+- `POST /matters/{id}/events`
 
-Example:
+Create a matter:
 
-```powershell
-curl.exe -H "Content-Type: application/json" -d "{\"id\":\"demo-1\",\"status\":\"active\"}" http://127.0.0.1:4173/matters
+```json
+{
+  "id": "matter-2026-001",
+  "title": "Northwind v. Contoso",
+  "jurisdiction": "Example County",
+  "docketNumber": "CV-2026-001",
+  "parties": [
+    { "name": "Northwind", "role": "claimant" },
+    { "name": "Contoso", "role": "respondent" }
+  ]
+}
 ```
 
-## Tests
+Append an event such as `{"type":"status.changed","status":"active"}`. Supported events are `status.changed`, `hold.placed`, `hold.released`, `deadline.added`, and `filing.recorded`. Each successful change increments the matter version and adds an audit-history item. Active holds prevent filing records; a closed matter cannot be reopened.
 
-```powershell
-npm ci
-npm test
-npm run check
-```
+## Design and scope
 
-## Scope
-
-This is a complete standalone starter with real validation and persistence. It is not a hosted SaaS deployment, and external identity, scaling, and operator integrations are intentionally not included.
+See [architecture](docs/architecture.md) and the [project page](docs/index.html). This is an administrative recordkeeping prototype, not legal advice or a court filing service. Do not store real client information without adding authentication, authorization, encryption, retention controls, backups, and appropriate security review.
