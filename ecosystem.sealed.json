@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-legal-digital-twin",
+  "iv": "kIFvYXuY0pU99tAe",
+  "authTag": "_flCDHdmJeomnx36_lxD_g",
+  "ciphertext": "TKhyTEyRDNLkmG4wIJIQdgEg5ZIfSzkfRnaxGRT4zaC6eBQ1txQAhSocblrlKa8NTDz3MBGWQ8MhXvD59j_TKxQK30TLMMfyIfbGBpwGINujtRm4MP7jMXu0qyNHj4OmgX746oYsvgk_aN4Iz61QuHuliLUHhGeIDhFLASEu_BPSMugQq2mprUtjRltixAsTp5Q_84fOh8pIDwRHQLsO5ss7iPBPRm6A7bmIplPBWX-J5YZLIUE6Vrv6igg03GnNRwWlP_s_s3YBvQxOFN7cYCOUKrfbposEenA0OuljuROy5hJxMnebqd5Buq-gwve_M2fXuRlLMmYaYmfcP04mojYIDy8JHDGrp7hF_aqDY9s9w-RqAPGwbSJncWS4o3JuJy5Bf3rb9o-T9-S7ILz7mmn4pY27jIIbUXaatPloiR_jCFlVdU1QQvsAE0KuQld4dnCYSVqOm7iFG_-8-mdRzPvbShz22jzQTLdv9KHbYyyYRyjRKAOLYtp5_by-7lA7zOUOClF5KbfRduAaJ7tgDhLyfwU3GZNJSKpPMDKFG47m7yqLJgksb27efLPZ8QX6tBXgLfHQA-3Je3dni_rOvRpPLG0UHLAJYD_jy76ptMxOWH6RteQOV7totPKZz-g1lN4s5eMtwOWXrBOfZ8-8lbamkMMEwPWryJqAb5MTpMT1yGB6Ibl8EVxTkCbLpf6rdFZ8tRpQUmfvicg81Kje3exbbGPWIwOSekByHo0rQFEPEG91SSBfzA",
+  "encryptedAt": "2026-12-11T08:51:32.295Z"
+}
