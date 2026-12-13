@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## ⚖️ 📜 🪞 🧬 🧰 🧄 🐹 Legal Digital Twin
+## ⚖️ Legal Digital Twin
 
-**About:** Auditable JavaScript matter digital twin for case status, deadlines, filings, and legal holds.
+**About 📜:** Auditable JavaScript matter digital twin for case status, 🪞 deadlines, filings, and legal holds. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-digital-twin/](https://simoouahbighalinoa.github.io/eco-legal-digital-twin/)
+🧬 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-digital-twin/](https://simoouahbighalinoa.github.io/eco-legal-digital-twin/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧄
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐹 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
